@@ -1,0 +1,62 @@
+Numbers: Datatype with 4 bytes of storage which holds integrers
+Strings: ordered sequesnce of characters
+List: ordered sequence of objects(mutable)
+Tuples: ordered sequence of objects(immutable)
+Dictionaries:key-value pairing that is unordered.Cannot be sortedbecause they are mappings not sequences.
+Sets:
+
+4*(6+5) =44
+4*6+5 = 29
+4+6*5 =34
+
+3+1.5+4=8.5
+type=float
+
+square root and square
+square=num**2
+square root=num**0.5
+
+myname[::-1] - reversing the string
+s='hello'
+s[4]
+s[-1]
+
+list1=[0,0,0]
+list1
+
+list=[0]*3
+list
+
+list3=[1,2,[3,4,'hello']]
+list3[2][2]='goodbye'
+list3
+
+list4=[5,3,4,6,1]
+list4.sort()
+list4
+
+d={'simple_key':'hello'}
+d['simple_key']
+
+d={'k1':{'k2':'hello'}}
+d['k1']['k2']
+
+d={'k1':[{'nest_key':['this is deep',['hello']]}]}
+d['k1'][0]['nest_key'][1][0]
+
+
+d={'k1':[1,2,{'k2':['this is tricky',{'tough':[1,2,['hello']]}]}]}
+d['k1'][2]['k2'][1]['tough'][2][0]
+
+Tuples:
+
+t=(1,2,3)
+
+Sets:
+
+list5=[1,2,2,33,4,4,11,22,3,3,2]
+set(list5)
+
+
+
+
